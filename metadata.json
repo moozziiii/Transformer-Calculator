@@ -1,0 +1,5 @@
+{
+  "name": "Transformer Current Calculator",
+  "description": "An application to calculate the full-load current for single-phase and three-phase transformers based on their kVA rating and voltage levels. The UI is presented in Thai.",
+  "requestFramePermissions": []
+}
